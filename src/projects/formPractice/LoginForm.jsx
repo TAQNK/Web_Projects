@@ -40,11 +40,12 @@ const LoginForm = () => {
             className="p-3 border-gray-400 border-2  "
             value={userLoginDetails.email}
             onChange={(e) => {
+              const email = e.target.value ; 
               SetUserLoginDetails({
                 ...userLoginDetails,
-                email: e.target.value,
+                email: email
               });
-              if (userLoginDetails.email.endsWith("@gmail.com")) {
+              if (email.endsWith("@gmail.com")) {
                 setEmailValidation(true);
               }else{
                 setEmailValidation(false)
@@ -58,12 +59,14 @@ const LoginForm = () => {
             className="p-3 border-gray-400  border-2"
             value={userLoginDetails.password}
             onChange={(e) => {
+                const password = e.target.value ;
               SetUserLoginDetails({
+              
                 ...userLoginDetails,
-                password: e.target.value,
+                password:password,
               });
 
-               if (userLoginDetails.password.length >= 8) {
+               if (password.length >= 8) {
                 setPasswordValidation(true);
               }else{
                 setPasswordValidation(false)
@@ -109,7 +112,11 @@ const LoginForm = () => {
             type="submit"
             className="bg-[#0034A1] p-3 text-white font-bold"
           />
+           <div className="text-sm -m-1">
+          Don't have a account ? <a className="text-red-500 font-medium cursor-pointer">Register </a>
         </div>
+        </div>
+       
       </div>
     </div>
   );

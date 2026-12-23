@@ -9,7 +9,7 @@ const RegistrationForm = () => {
             </div>
         </div>
 
-        <div className="h-full w-[50%]  p-[30px] flex flex-col gap-7">
+        <form className="h-full w-[50%]  p-[30px] flex flex-col gap-6">
             <h1 className="text-4xl">Register</h1>
             <p className="text-lg">Create a account. It's free and only take a minute.</p>
             <div className="flex gap-2.5 justify-between ">
@@ -23,8 +23,13 @@ const RegistrationForm = () => {
                 <input  type="checkbox"/>
                 <p>i accept <a href="https://google.com" className="text-red-600 font-semibold">Terms of Use</a> & <a href="https://google.com" className="text-red-600 font-semibold"    >Privacy Policy</a></p>
             </div>
+            
             <input type="submit" className="bg-[#0034A1] p-3 text-white font-bold"/>
+              <div className="text-sm -m-1">
+          Already have a account ? <a className="text-red-500 font-medium cursor-pointer">Login </a>
         </div>
+        </form>
+        
       </div>
     </div>
   );
